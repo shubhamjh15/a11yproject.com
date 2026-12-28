@@ -837,6 +837,12 @@
 			"description": "A tool that brings attention and understanding to how color contrast can affect different people with visual impairments.",
 			"additional": "Corey Ginnivan",
 			"url": "https://whocanuse.com/"
+		},
+		{
+			"title": "Why a 4.50:1 contrast ratio can fail WCAG",
+			"description": "Compare two color pairs that display the same rounded contrast ratio but have different pass and fail results. Download 100,719 test cases for checking how contrast tools handle rounding.",
+			"additional": "UNFCK",
+			"url": "https://unfck.site/research/contrast-rounding"
 		}
 	],
 	"communityHelp": [
